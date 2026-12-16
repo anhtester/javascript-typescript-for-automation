@@ -2,3 +2,9 @@ temp/
 sample1.txt
 sample3.json
 sample4.json
+
+node_module/
+.env
+reports/
+logs/
+.vscode/
